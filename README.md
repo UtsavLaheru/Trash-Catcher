@@ -1,3 +1,5 @@
+[![GitHub Stars](https://img.shields.io/github/stars/Utsavlaheru/Trash-Catcher)](https://github.com/UtsavLaheru/Trash-Catcher/stargazers)
+
 🎮 How to Play
 --------------
 
