@@ -1,6 +1,6 @@
 [![GitHub Stars](https://img.shields.io/github/stars/Utsavlaheru/Trash-Catcher)](https://github.com/UtsavLaheru/Trash-Catcher/stargazers)
 
-Team Project Link:[Link](https://github.com/UtsavLaheru/Green-Guardian) 
+**Team Project**:[Link](https://github.com/UtsavLaheru/Green-Guardian) 
 
 🎮 How to Play
 --------------
